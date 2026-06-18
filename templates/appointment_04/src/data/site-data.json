@@ -1,0 +1,38 @@
+{
+  "salon": {
+    "name": "Beispiel Friseursalon",
+    "tagline": "Ihr Haarstudio in Berlin",
+    "about": "Willkommen in unserem Salon! Wir bieten Ihnen professionelle Haarpflege und Styling in entspannter Atmosphäre. Buchen Sie jetzt Ihren Wunschtermin online.",
+    "phone": "+49 30 12345678",
+    "email": "info@beispiel-salon.de",
+    "address": "Hauptstraße 1, 10115 Berlin",
+    "openingHours": {
+      "Montag": "09:00 – 18:00",
+      "Dienstag": "09:00 – 18:00",
+      "Mittwoch": "09:00 – 18:00",
+      "Donnerstag": "09:00 – 19:00",
+      "Freitag": "09:00 – 19:00",
+      "Samstag": "09:00 – 16:00",
+      "Sonntag": "Ruhetag"
+    },
+    "salonType": "unisex",
+    "salonTypeLabel": "Damen & Herren",
+    "styleLevel": "mittel"
+  },
+  "seo": {
+    "title": "Beispiel Friseursalon — Ihr Haarstudio in Berlin",
+    "description": "Professionelle Haarpflege für Damen und Herren. Jetzt Termin online buchen."
+  },
+  "content": {
+    "welcomeHeading": "Ihr perfekter Look beginnt hier",
+    "welcomeSubtext": "Professionelle Haarpflege und Styling in entspannter Atmosphäre.",
+    "appointmentCta": "Termin buchen",
+    "contactHeading": "Kontakt & Anfahrt",
+    "footerText": "Wir freuen uns auf Ihren Besuch!"
+  },
+  "images": {},
+  "legal": {
+    "impressum": "## Impressum\n\n**Angaben gemäß § 5 TMG**\n\nBeispiel Friseursalon\nHauptstraße 1, 10115 Berlin",
+    "datenschutz": "## Datenschutzerklärung\n\nDiese Datenschutzerklärung klärt Sie über die Verarbeitung personenbezogener Daten auf unserer Website auf."
+  }
+}

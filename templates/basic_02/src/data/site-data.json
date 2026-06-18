@@ -1,0 +1,59 @@
+{
+  "restaurant": {
+    "name": "Beispiel Restaurant",
+    "tagline": "Genuss trifft Tradition",
+    "about": "Willkommen in unserem Restaurant! Seit vielen Jahren verwöhnen wir unsere Gäste mit frischen, regionalen Zutaten und herzlicher Gastfreundschaft. Unsere Küche verbindet traditionelle Rezepte mit modernen Einflüssen — jedes Gericht wird mit Liebe zubereitet.",
+    "phone": "+49 30 12345678",
+    "email": "info@beispiel-restaurant.de",
+    "address": "Hauptstraße 1, 10115 Berlin",
+    "openingHours": {
+      "Montag": "Ruhetag",
+      "Dienstag": "11:30 – 22:00",
+      "Mittwoch": "11:30 – 22:00",
+      "Donnerstag": "11:30 – 22:00",
+      "Freitag": "11:30 – 23:00",
+      "Samstag": "12:00 – 23:00",
+      "Sonntag": "12:00 – 21:00"
+    },
+    "cuisine": "Regional",
+    "priceRange": "mid"
+  },
+  "seo": {
+    "title": "Beispiel Restaurant — Genuss trifft Tradition",
+    "description": "Frische, regionale Küche in gemütlicher Atmosphäre. Besuchen Sie uns in Berlin!"
+  },
+  "content": {
+    "welcomeHeading": "Herzlich willkommen",
+    "welcomeSubtext": "Erleben Sie ehrliche Küche und herzliche Gastfreundschaft in gemütlicher Atmosphäre.",
+    "reservationCta": "Tisch reservieren",
+    "orderCta": "Jetzt bestellen",
+    "contactHeading": "Kontakt",
+    "footerText": "Wir freuen uns auf Ihren Besuch!"
+  },
+  "images": {},
+  "features": {
+    "hasReservation": false,
+    "hasOrdering": false,
+    "paypalClientId": ""
+  },
+  "menu": [
+    {
+      "title": "Vorspeisen",
+      "items": [
+        { "name": "Tagessuppe", "description": "Hausgemacht, mit frischem Brot", "price": "5,90 €" },
+        { "name": "Gemischter Salat", "description": "Saisonale Blattsalate mit Hausdressing", "price": "7,50 €" }
+      ]
+    },
+    {
+      "title": "Hauptgerichte",
+      "items": [
+        { "name": "Schnitzel Wiener Art", "description": "Mit Bratkartoffeln und Preiselbeeren", "price": "16,90 €" },
+        { "name": "Gemüsepfanne", "description": "Buntes Marktgemüse mit Kräuterreis", "price": "13,50 €" }
+      ]
+    }
+  ],
+  "legal": {
+    "impressum": "## Impressum\n\n**Angaben gemäß § 5 TMG**\n\nBeispiel Restaurant\nHauptstraße 1, 10115 Berlin",
+    "datenschutz": "## Datenschutzerklärung\n\nDiese Datenschutzerklärung klärt Sie über die Verarbeitung personenbezogener Daten auf unserer Website auf."
+  }
+}

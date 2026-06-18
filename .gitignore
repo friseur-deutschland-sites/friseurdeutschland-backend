@@ -1,0 +1,37 @@
+# Gizli bilgiler — ASLA commit edilmez
+.env
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Kullanıcı verileri
+downloads/
+builds/
+
+# Node / Next.js (template node_modules dahil)
+node_modules/
+.next/
+*.local
+
+# RestaurantAI kardeş proje — ayrı repo olmalı
+RestaurantAI/
+
+# Portal — kendi ayrı repo'su var
+portal/
+
+# Domain klasörleri
+restaurantdeutschland.de/
+
+# Log dosyaları
+*.log
+
+# Office geçici dosyaları
+~$*
+
+# IDE
+.vscode/
+.idea/
